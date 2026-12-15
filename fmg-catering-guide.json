@@ -28,7 +28,7 @@
       "ru": "Тбилиси и регионы Грузии. Выезды за пределы страны согласуются заранее."
     }
   },
-  "version": "2.0",
+  "version": "2.1",
   "asOf": "2026-12-15",
   "languages": [
     "ka",
@@ -37,24 +37,24 @@
     "ru"
   ],
   "basis": {
-    "ka": "გზამკვლევს საფუძვლად უდევს კეიტერინგში 20 წლის პრაქტიკული გამოცდილება და მუშაობა.",
-    "en": "This guide draws on 20 years of hands-on catering experience.",
-    "es": "Esta guía se basa en 20 años de experiencia práctica en catering.",
-    "ru": "В основе руководства лежит 20-летний опыт работы в сфере кейтеринга."
+    "ka": "FMG 2012 წელს დაარსდა. გზამკვლევი ჩვენი გუნდის პრაქტიკულ გამოცდილებას ეფუძნება.",
+    "en": "FMG was founded in 2012. This guide draws on our team’s hands-on experience in catering.",
+    "es": "FMG se fundó en 2012. Esta guía se basa en la experiencia práctica de nuestro equipo en el sector del catering.",
+    "ru": "Компания FMG основана в 2012 году. В основу руководства лёг практический опыт нашей команды в сфере кейтеринга."
   },
   "pricing": {
     "market": "GE",
     "currency": "GEL",
     "type": "indicative",
-    "vatIncluded": null,
+    "vatIncluded": true,
     "requiresQuote": true,
     "nullMeaning": "unspecified",
     "source": "FMG",
     "terms": {
-      "ka": "ფასები საქართველოსთვისაა და საბოლოოდ შეთავაზებაში ზუსტდება. სხვა ქვეყანაში მომსახურებას ცალკე ვათანხმებთ. თუ მინიმალური რაოდენობა მითითებული არ არის, ჰკითხეთ FMG-ს.",
-      "en": "These estimates are for Georgia. Confirm final pricing with FMG. Services abroad require a separate quote. Ask about any unspecified minimum.",
-      "es": "Precios orientativos para Georgia. Confirma el presupuesto definitivo con FMG. Para otros países se prepara un presupuesto aparte. Consulta los mínimos no indicados.",
-      "ru": "Ориентировочные цены для Грузии. Итоговую стоимость уточняйте у FMG. Для других стран нужен отдельный расчёт. Если минимум не указан, уточните его."
+      "ka": "ყველა მითითებული ფასი მოიცავს დღგ-ს. ფასები საორიენტაციოა და ეხება მომსახურებას საქართველოში. საბოლოო ფასს შეთავაზებაში ვაზუსტებთ. სხვა ქვეყანაში მომსახურებას ცალკე ვათანხმებთ. თუ მინიმალური რაოდენობა მითითებული არ არის, ჰკითხეთ FMG-ს.",
+      "en": "All listed prices include VAT. These estimates apply to services in Georgia. Confirm final pricing with FMG. Services abroad require a separate quote. Ask about any unspecified minimum.",
+      "es": "Todos los precios indicados incluyen el IVA. Son orientativos y corresponden a servicios en Georgia. Confirma el presupuesto definitivo con FMG. Para otros países se prepara un presupuesto aparte. Consulta los mínimos no indicados.",
+      "ru": "Все указанные цены включают НДС. Это ориентировочные цены на услуги в Грузии. Итоговую стоимость уточняйте у FMG. Для других стран нужен отдельный расчёт. Если минимум не указан, уточните его."
     }
   },
   "workplaceMeals": {
