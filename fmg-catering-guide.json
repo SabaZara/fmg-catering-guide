@@ -28,8 +28,8 @@
       "ru": "Тбилиси и регионы Грузии. Выезды за пределы страны согласуются заранее."
     }
   },
-  "version": "2.1",
-  "asOf": "2026-12-15",
+  "version": "2.2",
+  "asOf": "2026-12-21",
   "languages": [
     "ka",
     "en",
@@ -77,8 +77,8 @@
           "currency": "GEL",
           "unit": "per_person_per_meal",
           "type": "possible_amount",
-          "min": 5.5,
-          "max": 5.5
+          "min": 2.75,
+          "max": 2.75
         },
         "minimumPeopleForThisPrice": 100,
         "conditions": {
@@ -101,8 +101,8 @@
           "currency": "GEL",
           "unit": "per_person_per_meal",
           "type": "indicative_range",
-          "min": 7,
-          "max": 8
+          "min": 3.5,
+          "max": 4
         },
         "minimumPeopleForThisPrice": null,
         "conditions": {
@@ -125,8 +125,8 @@
           "currency": "GEL",
           "unit": "per_person_per_meal",
           "type": "indicative_range",
-          "min": 8,
-          "max": 10
+          "min": 4,
+          "max": 5
         },
         "minimumPeopleForThisPrice": null,
         "conditions": {
@@ -148,8 +148,8 @@
           "currency": "GEL",
           "unit": "per_person_per_meal",
           "type": "indicative_range",
-          "min": 12,
-          "max": 14
+          "min": 6,
+          "max": 7
         },
         "minimumPeopleForThisPrice": null,
         "conditions": {
@@ -194,8 +194,8 @@
         "currency": "GEL",
         "unit": "per_person",
         "type": "possible_range",
-        "min": 15,
-        "max": 20
+        "min": 7.5,
+        "max": 10
       },
       "orderType": "one_off_large_order",
       "minimumPeopleForThisPrice": null,
@@ -285,8 +285,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_amount",
-          "min": 100,
-          "max": 100
+          "min": 50,
+          "max": 50
         },
         "minimumGuestsForThisPrice": 100,
         "durationHours": {
@@ -318,8 +318,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_amount",
-          "min": 120,
-          "max": 120
+          "min": 60,
+          "max": 60
         },
         "minimumGuestsForThisPrice": 100,
         "durationHours": {
@@ -351,8 +351,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_range",
-          "min": 160,
-          "max": 180
+          "min": 80,
+          "max": 90
         },
         "minimumGuestsForThisPrice": 100,
         "durationHours": {
@@ -384,8 +384,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_range",
-          "min": 120,
-          "max": 160
+          "min": 60,
+          "max": 80
         },
         "minimumGuestsForThisPrice": null,
         "durationHours": {
@@ -418,8 +418,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_range",
-          "min": 160,
-          "max": 180
+          "min": 80,
+          "max": 90
         },
         "minimumGuestsForThisPrice": null,
         "hotDishesFinishedOnSite": true,
@@ -443,8 +443,8 @@
           "currency": "GEL",
           "unit": "per_guest_per_event",
           "type": "indicative_range",
-          "min": 250,
-          "max": 400
+          "min": 125,
+          "max": 200
         },
         "minimumGuestsForThisPrice": null,
         "coursesPerGuest": 4,
@@ -458,16 +458,16 @@
     ],
     "largeBuffetExample": {
       "guestCount": 1000,
-      "pricePerGuest": 50,
+      "pricePerGuest": 25,
       "currency": "GEL",
-      "total": 50000,
+      "total": 25000,
       "exampleOnly": true,
       "automaticDiscount": false,
       "note": {
-        "ka": "რა ჯდება 1 000 სტუმრის ფურშეტი, დამოკიდებულია მენიუსა და მომსახურებაზე. 50 ლარი ერთ სტუმარზე ერთ-ერთი შესაძლო მაგალითია. სხვა შეკვეთაზე ფასი ცალკე ითვლება.",
-        "en": "A buffet for 1,000 guests could cost GEL 50 per guest depending on menu and service. Pricing is specific to the event.",
-        "es": "Un bufé para 1.000 invitados podría costar 50 GEL por persona según el menú y el servicio. Cada evento se presupuesta por separado.",
-        "ru": "Фуршет на 1 000 гостей может стоить 50 лари на человека в зависимости от меню и обслуживания. Для каждого заказа нужен отдельный расчёт."
+        "ka": "რა ჯდება 1 000 სტუმრის ფურშეტი, დამოკიდებულია მენიუსა და მომსახურებაზე. 25 ლარი ერთ სტუმარზე ერთ-ერთი შესაძლო მაგალითია. სხვა შეკვეთაზე ფასი ცალკე ითვლება.",
+        "en": "A buffet for 1,000 guests could cost GEL 25 per guest depending on menu and service. Pricing is specific to the event.",
+        "es": "Un bufé para 1.000 invitados podría costar 25 GEL por persona según el menú y el servicio. Cada evento se presupuesta por separado.",
+        "ru": "Фуршет на 1 000 гостей может стоить 25 лари на человека в зависимости от меню и обслуживания. Для каждого заказа нужен отдельный расчёт."
       }
     },
     "moreInfo": {
@@ -499,7 +499,7 @@
           "es": "Responsable de servicio",
           "ru": "Менеджер по обслуживанию"
         },
-        "amount": 450,
+        "amount": 225,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -514,7 +514,7 @@
           "es": "Camarero",
           "ru": "Официант"
         },
-        "amount": 350,
+        "amount": 175,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -529,7 +529,7 @@
           "es": "Jefe de cocina",
           "ru": "Шеф-повар"
         },
-        "amount": 450,
+        "amount": 225,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -544,7 +544,7 @@
           "es": "Cocinero",
           "ru": "Повар"
         },
-        "amount": 350,
+        "amount": 175,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -559,7 +559,7 @@
           "es": "Personal técnico",
           "ru": "Технический персонал"
         },
-        "amount": 350,
+        "amount": 175,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -574,7 +574,7 @@
           "es": "Barman",
           "ru": "Бармен"
         },
-        "amount": 300,
+        "amount": 150,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "completed_menu_example",
@@ -589,7 +589,7 @@
           "es": "Limpieza",
           "ru": "Уборка"
         },
-        "amount": 300,
+        "amount": 150,
         "currency": "GEL",
         "basis": "service_line_unit",
         "source": "service_catalog",
@@ -3350,8 +3350,8 @@
           "currency": "GEL",
           "unit": "per_table_with_cover",
           "type": "indicative_amount",
-          "min": 40,
-          "max": 40
+          "min": 20,
+          "max": 20
         }
       },
       {
@@ -3366,8 +3366,8 @@
           "currency": "GEL",
           "unit": "per_table_with_cover",
           "type": "indicative_amount",
-          "min": 40,
-          "max": 40
+          "min": 20,
+          "max": 20
         }
       },
       {
