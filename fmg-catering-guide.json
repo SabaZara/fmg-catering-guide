@@ -29,12 +29,188 @@
     }
   },
   "version": "2.2",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-24",
   "languages": [
     "ka",
     "en",
     "es",
     "ru"
+  ],
+  "faq": [
+    {
+      "id": "tbilisi-buffet-100",
+      "sources": [
+        "/eventPricing/packages/0",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს თბილისში 100 პერსონაზე ფურშეტი?",
+        "en": "How much does a buffet reception for 100 guests cost in Tbilisi?",
+        "es": "¿Cuánto cuesta un bufé para 100 personas en Tiflis?",
+        "ru": "Сколько стоит фуршет на 100 человек в Тбилиси?"
+      },
+      "answer": {
+        "ka": "FMG-ის ორსაათიანი საპრეზენტაციო ფურშეტი 100 სტუმარზე საორიენტაციოდ 5 000 ლარი ღირს, ერთ სტუმარზე 50 ლარი დღგ-ის ჩათვლით. თითო სტუმარზე გათვლილია 7–8 კანაპე. 100 სტუმარს საშუალოდ 4 მიმტანი ემსახურება.",
+        "en": "FMG estimates GEL 5,000 for a two-hour launch reception for 100 guests, or GEL 50 per guest including VAT. Allow 7–8 canapés per person and an average of 4 waiters for 100 guests.",
+        "es": "Para un cóctel de presentación de dos horas con 100 invitados, FMG estima un total de 5.000 GEL, a 50 GEL por persona con IVA incluido. Se calculan de 7 a 8 canapés por persona y una media de 4 camareros por cada 100 invitados.",
+        "ru": "По оценке FMG, двухчасовой фуршет на презентации для 100 гостей стоит около 5 000 лари, по 50 лари на человека с НДС. На каждого гостя приходится 7–8 канапе. В среднем 100 гостей обслуживают 4 официанта."
+      }
+    },
+    {
+      "id": "reception-drinks",
+      "sources": [
+        "/eventPricing/packages/1",
+        "/eventPricing/packages/2",
+        "/eventPricing/optionsAreAlternatives",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს 100 სტუმრის საპრეზენტაციო ფურშეტი ალკოჰოლური სასმელებით ან საავტორო კოქტეილებით?",
+        "en": "What does a launch reception for 100 guests cost with alcoholic drinks or signature cocktails?",
+        "es": "¿Cuánto cuesta un cóctel de presentación para 100 invitados con bebidas alcohólicas o cócteles de autor?",
+        "ru": "Сколько стоит фуршет на презентации для 100 гостей с алкоголем или авторскими коктейлями?"
+      },
+      "answer": {
+        "ka": "ორსაათიანი ფურშეტი ალკოჰოლური სასმელებით დაახლოებით 6 000 ლარი ღირს, ერთ სტუმარზე 60 ლარი. საავტორო კოქტეილებით ფასი 8 000–9 000 ლარია, ერთ სტუმარზე 80–90 ლარი. ეს ორი სხვადასხვა შეთავაზებაა. ორივე ფასი დღგ-ს მოიცავს.",
+        "en": "For a two-hour reception, the estimate with alcoholic drinks is GEL 6,000 in total, or GEL 60 per guest. The signature cocktail option is GEL 8,000–9,000, or GEL 80–90 per guest. These are alternative packages. Both include VAT.",
+        "es": "Para dos horas, la opción con bebidas alcohólicas cuesta unos 6.000 GEL en total, a 60 GEL por persona. La opción con cócteles de autor cuesta entre 8.000 y 9.000 GEL, de 80 a 90 GEL por persona. Son dos opciones distintas y ambas incluyen el IVA.",
+        "ru": "На два часа вариант с алкогольными напитками обойдётся примерно в 6 000 лари, по 60 лари на гостя. Вариант с авторскими коктейлями стоит 8 000–9 000 лари, по 80–90 лари на гостя. Это два отдельных предложения, оба с НДС."
+      }
+    },
+    {
+      "id": "buffet-party-100",
+      "sources": [
+        "/eventPricing/packages/3",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს წვეულება ფურშეტით 100 სტუმარზე, თუ ის 4–6 საათს გრძელდება?",
+        "en": "What does a four- to six-hour buffet party for 100 guests cost?",
+        "es": "¿Cuánto cuesta una fiesta con bufé de 4 a 6 horas para 100 invitados?",
+        "ru": "Сколько стоит вечеринка с фуршетом на 100 гостей продолжительностью 4–6 часов?"
+      },
+      "answer": {
+        "ka": "100 სტუმარზე საორიენტაციო თანხაა 6 000–8 000 ლარი, ერთ სტუმარზე 60–80 ლარი დღგ-ის ჩათვლით. თითო სტუმარზე გათვლილ 11–14 ულუფაში ცხელი კერძებიც შედის.",
+        "en": "The estimate is GEL 6,000–8,000 for 100 guests, or GEL 60–80 per guest including VAT. The 11–14 servings per guest include hot food.",
+        "es": "El precio orientativo es de 6.000 a 8.000 GEL para 100 invitados, de 60 a 80 GEL por persona con IVA incluido. Las 11 a 14 porciones por invitado incluyen platos calientes.",
+        "ru": "Ориентировочная стоимость на 100 гостей составляет 6 000–8 000 лари, по 60–80 лари на человека с НДС. В 11–14 порций на гостя входят и горячие блюда."
+      }
+    },
+    {
+      "id": "event-inclusions",
+      "sources": [
+        "/eventPricing/inclusions",
+        "/eventPricing/priceFactors"
+      ],
+      "question": {
+        "ka": "რა შედის ფურშეტის ფასში და რისთვის იხდის დამკვეთი ცალკე?",
+        "en": "What is included in a buffet quote and what costs extra?",
+        "es": "¿Qué incluye el precio del bufé y qué se cobra aparte?",
+        "ru": "Что входит в стоимость фуршета и что оплачивается отдельно?"
+      },
+      "answer": {
+        "ka": "ფასი მოიცავს შეთანხმებული მენიუსთვის საჭირო სტანდარტულ ინვენტარს, მიმტანებს, ტრანსპორტირებასა და სერვისის მენეჯერს. მაგიდები, მათ შორის კოქტეილის მაგიდები, გადასაფარებლები, ერთჯერადი ნივთები და კონკრეტული ღონისძიებისთვის შეძენილი ნივთები ცალკე ფასდება. ფასზე მოქმედებს სტუმრების რაოდენობა, დეკორი, მიმტანების ჩაცმულობა და ექსკლუზიური ინვენტარის მოთხოვნაც.",
+        "en": "The price covers standard equipment for the agreed menu, waitstaff, transport and a service manager. Tables, including cocktail tables, tablecloths, disposables and items purchased specifically for the event are priced separately. Guest count, décor, staff attire and special equipment requests also affect the price.",
+        "es": "El precio incluye el material estándar para el menú acordado, los camareros, el transporte y el responsable del servicio. Las mesas, incluidas las de cóctel, los manteles, los artículos desechables y las compras para ese evento se cobran aparte. También influyen el número de invitados, la decoración, el vestuario de los camareros y las solicitudes de material exclusivo.",
+        "ru": "В цену входят стандартный инвентарь для согласованного меню, работа официантов и менеджера по обслуживанию, а также транспорт. Столы, включая коктейльные, скатерти, одноразовые принадлежности и покупки специально для мероприятия оплачиваются отдельно. На цену также влияют число гостей, декор, форма официантов и требования к особому инвентарю."
+      }
+    },
+    {
+      "id": "seated-dinner",
+      "sources": [
+        "/eventPricing/packages/4",
+        "/eventPricing/packages/5",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს ვახშამი მაგიდასთან მომსახურებით და რამდენი მიმტანია საჭირო?",
+        "en": "How much does a seated dinner cost and how many waiters are needed?",
+        "es": "¿Cuánto cuesta una cena servida en mesa y cuántos camareros hacen falta?",
+        "ru": "Сколько стоит ужин с обслуживанием за столом и сколько нужно официантов?"
+      },
+      "answer": {
+        "ka": "ვახშამი ერთ სტუმარზე დაახლოებით 80–90 ლარი ღირს. ცხელი კერძების მომზადებას ადგილზე ვასრულებთ. ყოველ 10 სტუმარს ერთი მიმტანი ემსახურება. ოთხკერძიანი სეტ-მენიუ ერთ სტუმარზე 125–200 ლარი ღირს, ყოველ ორ სტუმარს ერთი მიმტანი ემსახურება. ფასებში შედის დღგ.",
+        "en": "A seated dinner costs about GEL 80–90 per guest. The team finishes hot dishes on site and assigns one waiter per 10 guests. A four-course set menu costs about GEL 125–200 per guest with one waiter per two guests. Both estimates include VAT.",
+        "es": "Una cena cuesta unos 80–90 GEL por persona. El equipo termina los platos calientes en el lugar del evento y asigna un camarero por cada 10 invitados. El menú de cuatro platos cuesta unos 125–200 GEL por persona, con un camarero por cada dos invitados. Ambos precios incluyen el IVA.",
+        "ru": "Ужин стоит примерно 80–90 лари на человека. Горячие блюда доводят до готовности на месте. На 10 гостей приходится один официант. Сет из четырёх блюд стоит около 125–200 лари на гостя, один официант обслуживает двоих. Обе цены включают НДС."
+      }
+    },
+    {
+      "id": "large-buffet-example",
+      "sources": [
+        "/eventPricing/largeBuffetExample",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა შეიძლება ღირდეს ფურშეტი 1 000 სტუმარზე?",
+        "en": "How much might a buffet for 1,000 guests cost?",
+        "es": "¿Cuánto puede costar un bufé para 1.000 invitados?",
+        "ru": "Сколько может стоить фуршет на 1 000 гостей?"
+      },
+      "answer": {
+        "ka": "ერთ-ერთი შესაძლო გათვლით, 1 000 სტუმრის ფურშეტი ჯდება 25 000 ლარი, ერთ სტუმარზე 25 ლარი დღგ-ის ჩათვლით. ეს მხოლოდ მაგალითია. ფასდაკლება ავტომატურად არ მოქმედებს. თანხას მენიუსა და მომსახურების მიხედვით ვითვლით.",
+        "en": "One example is GEL 25,000 for 1,000 guests, or GEL 25 per guest including VAT. There is no automatic volume discount. The menu and service determine the quote for each event.",
+        "es": "Un ejemplo de presupuesto para 1.000 invitados es de 25.000 GEL en total, a 25 GEL por persona con IVA incluido. No hay un descuento automático por volumen. El importe depende del menú y del servicio.",
+        "ru": "Один из возможных расчётов на 1 000 гостей составляет 25 000 лари, по 25 лари на человека с НДС. Скидка за количество гостей автоматически не применяется. Стоимость зависит от меню и обслуживания."
+      }
+    },
+    {
+      "id": "workplace-delivery",
+      "sources": [
+        "/workplaceMeals/options/0",
+        "/workplaceMeals/mealComposition",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს კორპორატიული კვება 100 თანამშრომლისთვის მხოლოდ მიტანით?",
+        "en": "How much does meal delivery for 100 employees cost?",
+        "es": "¿Cuánto cuesta entregar una comida para 100 empleados?",
+        "ru": "Сколько стоит доставка обеда для 100 сотрудников?"
+      },
+      "answer": {
+        "ka": "100 ადამიანიდან ერთი კვება შეიძლება ღირდეს 5,50 ლარი ერთ ადამიანზე, ანუ 550 ლარი 100 ადამიანზე, დღგ-ის ჩათვლით. ეს ფასი შესაძლებელია, თუ ადგილზე საკვებს FMG-ის თანამშრომელი არ გასცემს. მენიუ დღეების მიხედვით იცვლება.",
+        "en": "For groups of 100 or more, FMG may offer one meal at GEL 5.50 per person, or GEL 550 for 100 people including VAT. This rate is for delivery only, without FMG staff serving food on site. The menu varies by day.",
+        "es": "A partir de 100 personas, FMG puede ofrecer una comida por 5,50 GEL por persona, es decir, 550 GEL para 100 personas con IVA incluido. Esta tarifa solo contempla la entrega, sin personal de FMG para servir la comida. El menú varía según el día.",
+        "ru": "При заказе от 100 человек обед может стоить 5,50 лари на человека, то есть 550 лари на 100 человек с НДС. Эта цена действует при доставке без раздачи еды сотрудниками FMG на месте. Меню меняется по дням."
+      }
+    },
+    {
+      "id": "sandwich-and-salad",
+      "sources": [
+        "/oneOffOrders",
+        "/pricing"
+      ],
+      "question": {
+        "ka": "რა ღირს მხოლოდ სენდვიჩისა და სალათის დიდი შეკვეთა?",
+        "en": "What does a large order of sandwiches and salads cost?",
+        "es": "¿Cuánto cuesta un pedido grande de sándwiches y ensaladas?",
+        "ru": "Сколько стоит крупный заказ сэндвичей и салатов?"
+      },
+      "answer": {
+        "ka": "ერთჯერადი დიდი შეკვეთისას სენდვიჩი და სალათი ერთ ადამიანზე შეიძლება ღირდეს 7,50–10 ლარი დღგ-ის ჩათვლით. რაოდენობას, მიტანას, შეფუთვასა და მომსახურებას წინასწარ ვათანხმებთ.",
+        "en": "A large one-off order of just a sandwich and salad may cost GEL 7.50–10 per person including VAT. Quantity, delivery, packaging and service are agreed in advance.",
+        "es": "En un pedido puntual de gran volumen, un sándwich y una ensalada pueden costar entre 7,50 y 10 GEL por persona con IVA incluido. Se acuerdan previamente la cantidad, la entrega, el embalaje y el servicio.",
+        "ru": "При крупном разовом заказе только сэндвича и салата стоимость может составить 7,50–10 лари на человека с НДС. Количество, доставку, упаковку и обслуживание согласовываем заранее."
+      }
+    },
+    {
+      "id": "lunch-boxes",
+      "sources": [
+        "/lunchBoxes"
+      ],
+      "question": {
+        "ka": "რა შედის ლანჩბოქსში და როდის უნდა მივირთვათ?",
+        "en": "What comes in a lunch box and when should I eat it?",
+        "es": "¿Qué incluye un almuerzo individual y cuándo conviene consumirlo?",
+        "ru": "Что входит в ланч-бокс и когда лучше съесть обед?"
+      },
+      "answer": {
+        "ka": "ლანჩბოქსი ერთ კვებაზეა გათვლილი. მენიუში მონაცვლეობით შედის ძირითადი კერძი, გარნირი, სალათი და ცომეული ან დესერტი. წვნიანი არ შედის. FMG გირჩევთ, კერძი მიწოდებიდან ერთი საათის განმავლობაში მიირთვათ. დაიცავით შენახვის პირობები და კერძზე მითითებული უფრო მოკლე ვადა.",
+        "en": "Each box contains one meal. The rotating menu includes a main dish, a side, a salad and a baked item or dessert. Soup is not included. FMG recommends eating the meal within one hour of delivery. Follow the storage instructions and any shorter time limit on the meal.",
+        "es": "Cada caja contiene una comida. El menú varía e incluye un plato principal, guarnición, ensalada y una pieza de panadería o un postre. No incluye sopa. FMG recomienda consumirlo en la hora siguiente a la entrega. Respeta las indicaciones de conservación y cualquier plazo más corto indicado para el plato.",
+        "ru": "Ланч-бокс рассчитан на один приём пищи. В меню чередуются основные блюда, гарниры, салаты, выпечка или десерты. Супы в ланч-боксы не входят. FMG рекомендует съесть обед в течение часа после доставки. Соблюдайте условия хранения и указанный для блюда срок, если он короче."
+      }
+    }
   ],
   "basis": {
     "ka": "FMG 2012 წელს დაარსდა. გზამკვლევი ჩვენი გუნდის პრაქტიკულ გამოცდილებას ეფუძნება.",
